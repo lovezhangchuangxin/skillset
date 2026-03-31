@@ -4,7 +4,7 @@
   "description": "Multi-agent skill package manager CLI",
   "type": "module",
   "bin": {
-    "skillset": "./dist/cli/index.js"
+    "skillset": "./dist/index.mjs"
   },
   "scripts": {
     "build": "tsdown",
