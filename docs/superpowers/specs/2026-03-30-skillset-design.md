@@ -304,7 +304,7 @@ $ skillset init
 | 文件哈希 | Node crypto（内置） | lock 文件完整性校验 |
 | 测试 | Vitest | 快速、TS 原生支持 |
 | 打包 | tsdown（基于 rolldown） | 新一代高性能打包工具 |
-| 发布 | npm | `npm install -g skillset` |
+| 发布 | npm | `npm install -g @keqing7/skillset`（可执行命令仍为 `skillset`） |
 
 所有依赖通过 `pnpm add` 安装最新版本。
 

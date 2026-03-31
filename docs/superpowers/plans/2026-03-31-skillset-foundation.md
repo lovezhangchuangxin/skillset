@@ -50,18 +50,21 @@ Write `package.json` with:
 
 ```json
 {
-  "name": "skillset",
+  "name": "@keqing7/skillset",
   "version": "0.1.0",
   "description": "Multi-agent skill package manager CLI",
   "type": "module",
   "bin": {
-    "skillset": "./dist/cli/index.js"
+    "skillset": "./dist/index.mjs"
   },
   "scripts": {
     "build": "tsdown",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "engines": {
     "node": ">=20.0.0"
